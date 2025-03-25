@@ -33,7 +33,7 @@ Prepare yourself for the upcoming weeks by watching the videos and setting up yo
 | **🎯 Introduction to Programming** | Learn the basics of programming                 | [🎥 Programming Basics Video](https://www.youtube.com/watch?v=gHg4FBnT3Fw) |
 | **🏆 Programming Competitions**  | Understand why programming competitions are important | [🎥 Competitions Insight Video](https://youtu.be/F2_2QMiZbOI?si=jvFjuswS7_9lRZXu) |
 | **📘 Codeforces Guide**          | Learn how to use Codeforces effectively         | [🎥 Codeforces Tutorial](https://youtu.be/6iFozFo6sc0?si=BbocN2tjKgXN4xjQ) |
-| **📗 VJudge Guide**              | Learn how to use VJudge effectively             | [🎥 VJudge Tutorial](https://youtu.be/) |
+| **📗 VJudge Guide**              | Learn how to use VJudge effectively             | [🎥 VJudge Tutorial](https://youtu.be/KBZeSHUxFY0?si=JQpeASU-KueQSJjx) |
 
 ## 🌐 Connect with Us
 
