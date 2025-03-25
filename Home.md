@@ -1,23 +1,29 @@
-# Level 0 - 2025 🎯
+# 🎯ICPC ANU Community - Level 0 - 2025  
 
-Welcome to the Level 0 Training Wiki! This is your guide throughout the journey. Below are the weekly materials, problems, and resources to help you progress.
+Welcome to the **Level 0 Training Wiki!** This is your guide throughout the journey. Below are the weekly materials, problems, and resources to help you progress.  
 
-## 📅 Weekly Schedule
-- [Week 1](https://github.com/your-repo/wiki/Week-1)
-- [Week 2](#) (Coming Soon)
-- [Week 3](#) (Coming Soon)
+## 📅 Weekly Schedule  
 
-## 🔗 Useful Links
-- [How to Submit](https://github.com/your-repo/wiki/Submission-Guide)
-- [Frequently Asked Questions](https://github.com/your-repo/wiki/FAQ)
-- [Join Our Discord](https://discord.gg/your-invite)
+| 📅 Week  | 📖 Topic |
+|---------|---------------------------------------------------------------|
+| [**Week 0**](https://github.com/sayedmostaf/ICPC-ANU-Community-Level-0-2025/wiki/Week-00-(Orientation-Week)) | *🚀 Introduction to programming, online judges, and setting up your environment.* |
+| [**Week 1**](https://github.com/your-repo/wiki/Week-1) | *🖥️ Introduction to C++: Basic structure (Syntax, Comments), Data types and variables, Operators, Input and Output, Errors, Comments.* |
+| **Week 2** | *🔀 Conditions: If-Else, Switch.* |
+| **Week 3** | *🔁 Loops: For, While, Do-while.* |
+| **Week 4** | *📊 Arrays: 1D, 2D, and 3D arrays.* |
+| **Week 5** | *🔧 Functions: Creating and using functions, Built-in Functions.* |
 
-## 🚀 Getting Started
-1. Read the [Week 1 Material](https://github.com/your-repo/wiki/Week-1).
-2. Solve the problems listed.
-3. Submit your solutions via the provided platform.
-4. Ask questions and discuss in the community.
+## 🚀 Getting Started  
+1️⃣ Read the [Week 0 Material](https://github.com/sayedmostaf/ICPC-ANU-Community-Level-0-2025/wiki/Week-00-(Orientation-Week)).  
+2️⃣ Set up your coding environment.  
+3️⃣ Explore online judges and submission guidelines.  
+4️⃣ Join the community & start coding!  
+
+## 🌐 Connect with Us  
+| 📢 Platform | 📝 Description | 🔗 Link |
+|------------|--------------------------|------------------------------------|
+| **📘 Facebook** | Community page for updates & discussions | [ICPC ANU Facebook Page](https://www.facebook.com/profile.php?id=61567179833991) |
+| **🎥 YouTube** | Video tutorials & competition insights | [ICPC ANU YouTube Channel](https://www.youtube.com/@ICPCANU) |
 
 ---
 Happy Coding! 🚀💻  
-
