@@ -29,7 +29,7 @@ Prepare yourself for the upcoming weeks by watching the videos and setting up yo
 
 | 📚 Section                       | 📝 Description                                      | 🔗 Link |
 |-------------------------------|--------------------------------------------------|------|
-| **📜 Our Material Guide**        | How to use GitHub for your training             | 🏗️ Coming Soon |
+| **📜 Our Material Guide**        | How to use GitHub for your training             | 🎥 [How to use our material](https://youtu.be/zxsYV1W0_V0?si=sft2-HfVNiiULnBP) |
 | **🎯 Introduction to Programming** | Learn the basics of programming                 | [🎥 Programming Basics Video](https://www.youtube.com/watch?v=gHg4FBnT3Fw) |
 | **🏆 Programming Competitions**  | Understand why programming competitions are important | [🎥 Competitions Insight Video](https://youtu.be/F2_2QMiZbOI?si=jvFjuswS7_9lRZXu) |
 | **📘 Codeforces Guide**          | Learn how to use Codeforces effectively         | [🎥 Codeforces Tutorial](https://youtu.be/6iFozFo6sc0?si=BbocN2tjKgXN4xjQ) |
