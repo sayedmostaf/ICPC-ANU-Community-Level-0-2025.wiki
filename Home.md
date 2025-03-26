@@ -7,7 +7,7 @@ Welcome to the **Level 0 Training Wiki!** This is your guide throughout the jour
 | 📅 Week  | 📖 Topic |
 |---------|---------------------------------------------------------------|
 | [**Week 0**](https://github.com/sayedmostaf/ICPC-ANU-Community-Level-0-2025/wiki/Week-00-(Orientation-Week)) | *🚀 Introduction to programming, online judges, and setting up your environment.* |
-| [**Week 1**](https://github.com/sayedmostaf/ICPC-ANU-Community-Level-0-2025/wiki/Week-01-(Introduction-to-Cpp)) | *🖥️ Introduction to C++: Basic structure (Syntax, Comments), Data types and variables, Operators, Input and Output, Errors, Comments.* |
+| [**Week 1**](https://github.com/sayedmostaf/ICPC-ANU-Community-Level-0-2025/wiki/Week-01-(Fundamentals-of-Cpp-Programming)) | *🖥️ Introduction to C++: Basic structure (Syntax, Comments), Data types and variables, Operators, Input and Output, Errors, Comments.* |
 | **Week 2** | *🔀 Conditions: If-Else, Switch.* |
 | **Week 3** | *🔁 Loops: For, While, Do-while.* |
 | **Week 4** | *📊 Arrays: 1D, 2D, and 3D arrays.* |
