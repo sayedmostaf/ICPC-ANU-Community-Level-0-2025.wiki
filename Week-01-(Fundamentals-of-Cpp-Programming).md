@@ -1,4 +1,4 @@
-# 🚀 Week 1 - Introduction to C++  
+# 🚀 Week 1 - Fundamentals of C++ Programming  
 
 ## 🎉 Welcome to Week 1!  
 This week, we will **explore the essentials of C++ programming**. We’ll cover key topics such as:  
