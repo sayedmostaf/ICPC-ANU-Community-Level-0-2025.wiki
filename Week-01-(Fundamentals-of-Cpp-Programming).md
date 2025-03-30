@@ -39,28 +39,29 @@ Be sure to utilize the **resources, lectures, and practice problems** provided t
 |---------------------------|------------|
 | 📹 **Recording**          | [Watch Here](#) |
 | 💻 **Codes and Solutions** | *Soon* |
-
 ---
+
 ## 📄 Practice Sheet  
 
 Challenge yourself, and don’t hesitate to seek help when needed! 🚀  
 
 ### 📑 Sheet Link: [Access Problem Sheet](https://codeforces.com/group/MWSDmqGsZm/contest/219158)  
 
-### 📝 Problems (Soon):  
+### 📝 Problems:  
+This practice sheet includes problems from **A to H**, covering fundamental programming concepts. Try solving them on your own before checking the solutions!  
 
-| 🔍 **Problem Name**                  | 🎥 **Video Solution** | 💻 **Code Solution** |
-|--------------------------------------|----------------------|----------------------|
-| A - Say Hello With C++               | [Watch Solution](#)  | [Code](#)           |
-| B - Basic Data Types                 | [Watch Solution](#)  | [Code](#)           |
-| C - Simple Calculator                | [Watch Solution](#)  | [Code](#)           |
-| D - Difference                        | [Watch Solution](#)  | [Code](#)           |
-| E - Area of a Circle                  | [Watch Solution](#)  | [Code](#)           |
-| F - Digits Summation                  | [Watch Solution](#)  | [Code](#)           |
-| G - Summation from 1 to N             | [Watch Solution](#)  | [Code](#)           |
-| H - Two Numbers                       | [Watch Solution](#)  | [Code](#)           |
+- **A** - Say Hello With C++  
+- **B** - Basic Data Types  
+- **C** - Simple Calculator  
+- **D** - Difference  
+- **E** - Area of a Circle  
+- **F** - Digits Summation  
+- **G** - Summation from 1 to N  
+- **H** - Two Numbers  
 
+Stay consistent and keep practicing! 💪
 ---
+
 ## 📄 Additional Problems  
 
 ⚠️ **Notice: Don't forget to join the group first before accessing the problems!**
