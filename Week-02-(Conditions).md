@@ -16,7 +16,7 @@ Be sure to utilize the **resources, lectures, and practice problems** provided t
 
 | 📝 **Topic** | 🎬 **Type** | 🔗 **Link** |
 |-------------|------------|------------|
-| Conditions | 📄 Slides | [View Here](https://github.com/sayedmostaf/ICPC-ANU-Community-Level-0-2025/blob/main/week-2/lecture/week2-slides.html) |
+| Conditions | 📄 Slides | [View Here](https://sayedmostaf.github.io/ICPC-ANU-Community-Level-0-2025/week-2/lecture/week2-slides.html) |
 | Comparison Operators | 🎥 Video | [Watch Here](https://youtu.be/n1IcMobC9NE?si=F1rQhp__MoZuu3YB) |
 | Conditions Part 1 | 🎥 Video | [Watch Here](https://youtu.be/mzD9NIkI0A8?si=o-8eo1FPt735AZB2) |
 | Conditions Part 2 | 🎥 Video | [Watch Here](https://youtu.be/gE4VkkNLlUc?si=HYxlsg7dVynUVxYZ) |
