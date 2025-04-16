@@ -32,7 +32,7 @@ Be sure to utilize the **resources, lectures, and practice problems** provided t
 
 | 📝 **Topic** | 🔗 **Link** |
 |-------------|------------|
-| 📹 **Recording** | [Watch Here](#) |
+| 📹 **Recording** | [Watch Here](https://youtu.be/owDS6Cu15NA?si=6n_Z_VuANTgwVt-O) |
 | 💻 **Codes and Solutions** | *Soon* |
 
 ---
