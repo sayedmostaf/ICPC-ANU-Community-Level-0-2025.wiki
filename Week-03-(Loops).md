@@ -18,7 +18,7 @@ Be sure to utilize the **resources, lectures, and practice problems** provided t
 
 | 📝 **Topic** | 🎬 **Type** | 🔗 **Link** |
 |-------------|------------|------------|
-| Loops | 📄 Slides | [View Here](#) |
+| Loops | 📄 Slides | [View Here](https://sayedmostaf.github.io/ICPC-ANU-Community-Level-0-2025/week-3/lecture/week3-slides.html) |
 | Introduction to loops | 🎥 Video | [Watch Here](https://youtu.be/7qk6QqNw1tE?si=h5ByV2Css1_OMmxj) |
 | For loops | 🎥 Video | [Watch Here](https://youtu.be/Y__kU86xG4c?si=fv-W2-O3v9AghaKi) |
 | While loops | 🎥 Video | [Watch Here](https://youtu.be/9O8u7-0TCfM?si=5tpJYA7RtBPWyvEf) |
