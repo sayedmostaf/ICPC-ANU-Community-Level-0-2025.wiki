@@ -1,7 +1,7 @@
 # 🚀 Week 4 - Arrays
 
 ## 🎉 Welcome to Week 4!
-This week, we’ll dive into loops in C++, a fundamental concept that allows us to repeat actions efficiently. By the end of the week, you’ll be confident using different types of loops such as:  
+This week, we’ll dive into Arrays in C++, a fundamental concept that allows us to repeat actions efficiently. By the end of the week, you’ll be confident using different types of Arrays such as:  
 ✔️ Introduction to `arrays`  
 ✔️ `1D` arrays  
 ✔️ `2D` arrays  
