@@ -16,7 +16,7 @@ Be sure to utilize the **resources, lectures, and practice problems** provided t
 
 | 📝 **Topic** | 🎬 **Type** | 🔗 **Link** |
 |-------------|------------|------------|
-| Arrays | 📄 Slides | [View Here](#) |
+| Arrays | 📄 Slides | [View Here](https://sayedmostaf.github.io/ICPC-ANU-Community-Level-0-2025/week-4/lecture/week4-slides.html) |
 | Introduction to Arrays | 🎥 Video | [Watch Here](https://youtu.be/5iBoght11h4?si=-trCkyND2c7mZHvO) |
 | 1D Arrays | 🎥 Video | [Watch Here](https://youtu.be/SXhyiLLERsA?si=JIlWxXyBSy83p2UV) |
 | Arrays of Characters | 🎥 Video | [Watch Here](https://youtu.be/4EgAYI9gr4s?si=EdNbQ7YuiIXD-mBO) |
