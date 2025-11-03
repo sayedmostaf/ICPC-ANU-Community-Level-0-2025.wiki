@@ -67,7 +67,7 @@ Stay consistent and keep practicing! 💪
 
 ⚠️ **Notice: Don't forget to join the group first before accessing the problems!**
 
-### 📑 Sheet Link: [Access Problem Sheet](https://vjudge.net/group/level_0_training_2025)  
+### 📑 Sheet Link: [Access Problem Sheet](https://vjudge.net/group/level_0_training_2026)  
 ---
 
 
