@@ -11,7 +11,7 @@ Welcome to the **Level 0 Training Wiki!** This is your guide throughout the jour
 | [**Week 2**](https://github.com/sayedmostaf/ICPC-ANU-Community-Level-0-2025/wiki/Week-02-(Conditions)) | *🔀 Conditions: If-Else, Switch.* | 
 | [**Week 3**](https://github.com/sayedmostaf/ICPC-ANU-Community-Level-0-2025/wiki/Week-03-(Loops)) | *🔁 Loops: For, While, Do-while.* | 
 | [**Week 4**](https://github.com/sayedmostaf/ICPC-ANU-Community-Level-0-2025/wiki/Week-04-(Arrays)) | *📊 Arrays: 1D, 2D, and 3D arrays.* | 
-| **Week 5** | *🔧 Functions: Creating and using functions, Built-in Functions.* |
+| **Week 5** | *🔧 Char Arrays, and Strings Functions. * |
 
 ## 🚀 Getting Started  
 1️⃣ Read the [Week 0 Material](https://github.com/sayedmostaf/ICPC-ANU-Community-Level-0-2025/wiki/Week-00-(Orientation-Week)).  
